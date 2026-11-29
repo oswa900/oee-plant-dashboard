@@ -80,6 +80,16 @@ def get_downtime_pareto(df: pd.DataFrame) -> pd.DataFrame:
     return pareto
 
 
+def get_reliability_kpis(df: pd.DataFrame) -> dict:
+    """Calcula MTBF (Mean Time Between Failures) y MTTR (Mean Time To Repair) en minutos."""
+    failures = df[df["downtime_min"] > 0]
+    total_operating = float(df["operating_time_min"].sum())
+    failure_count = len(failures)
+    mtbf = total_operating / failure_count if failure_count > 0 else total_operating
+    mttr = float(failures["downtime_min"].mean()) if failure_count > 0 else 0.0
+    return {"mtbf_min": round(mtbf, 1), "mttr_min": round(mttr, 1), "failure_events": failure_count}
+
+
 if __name__ == "__main__":
     load_csv_to_sqlite()
     metrics_df = compute_oee_metrics()

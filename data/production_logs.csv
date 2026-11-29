@@ -1,0 +1,271 @@
+date,shift,line_id,planned_time_min,downtime_min,downtime_reason,ideal_cycle_time_sec,total_units,defective_units
+2026-10-01,Turno 1 - Matutino,Line_A_Assembly,480,11,Falta de Material,12.0,2081,40
+2026-10-01,Turno 2 - Vespertino,Line_A_Assembly,480,21,Falta de Material,12.0,1906,34
+2026-10-01,Turno 3 - Nocturno,Line_A_Assembly,480,16,Falta de Material,12.0,1955,70
+2026-10-01,Turno 1 - Matutino,Line_B_CNC,480,57,Falta de Material,18.0,1326,28
+2026-10-01,Turno 2 - Vespertino,Line_B_CNC,480,0,Sin Paro,18.0,1425,50
+2026-10-01,Turno 3 - Nocturno,Line_B_CNC,480,66,Falla Mecánica,18.0,1123,41
+2026-10-01,Turno 1 - Matutino,Line_C_Packaging,480,37,Ajuste de Calidad,8.0,3101,87
+2026-10-01,Turno 2 - Vespertino,Line_C_Packaging,480,0,Sin Paro,8.0,3103,59
+2026-10-01,Turno 3 - Nocturno,Line_C_Packaging,480,0,Sin Paro,8.0,3004,74
+2026-10-02,Turno 1 - Matutino,Line_A_Assembly,480,15,Falla Mecánica,12.0,2060,49
+2026-10-02,Turno 2 - Vespertino,Line_A_Assembly,480,39,Ajuste de Calidad,12.0,1901,82
+2026-10-02,Turno 3 - Nocturno,Line_A_Assembly,480,0,Sin Paro,12.0,1909,49
+2026-10-02,Turno 1 - Matutino,Line_B_CNC,480,16,Falta de Material,18.0,1362,70
+2026-10-02,Turno 2 - Vespertino,Line_B_CNC,480,58,Falla Mecánica,18.0,1281,64
+2026-10-02,Turno 3 - Nocturno,Line_B_CNC,480,64,Ajuste de Calidad,18.0,1175,54
+2026-10-02,Turno 1 - Matutino,Line_C_Packaging,480,42,Cambio de Herramienta,8.0,2861,73
+2026-10-02,Turno 2 - Vespertino,Line_C_Packaging,480,50,Falla Mecánica,8.0,2815,70
+2026-10-02,Turno 3 - Nocturno,Line_C_Packaging,480,35,Falla Mecánica,8.0,2679,51
+2026-10-03,Turno 1 - Matutino,Line_A_Assembly,480,54,Ajuste de Calidad,12.0,1921,62
+2026-10-03,Turno 2 - Vespertino,Line_A_Assembly,480,0,Sin Paro,12.0,2097,37
+2026-10-03,Turno 3 - Nocturno,Line_A_Assembly,480,30,Falla Mecánica,12.0,1790,63
+2026-10-03,Turno 1 - Matutino,Line_B_CNC,480,50,Cambio de Herramienta,18.0,1373,59
+2026-10-03,Turno 2 - Vespertino,Line_B_CNC,480,0,Sin Paro,18.0,1448,31
+2026-10-03,Turno 3 - Nocturno,Line_B_CNC,480,0,Sin Paro,18.0,1343,58
+2026-10-03,Turno 1 - Matutino,Line_C_Packaging,480,45,Falla Mecánica,8.0,2954,51
+2026-10-03,Turno 2 - Vespertino,Line_C_Packaging,480,0,Sin Paro,8.0,3264,45
+2026-10-03,Turno 3 - Nocturno,Line_C_Packaging,480,40,Cambio de Herramienta,8.0,2610,53
+2026-10-04,Turno 1 - Matutino,Line_A_Assembly,480,0,Sin Paro,12.0,2190,46
+2026-10-04,Turno 2 - Vespertino,Line_A_Assembly,480,30,Cambio de Herramienta,12.0,2020,62
+2026-10-04,Turno 3 - Nocturno,Line_A_Assembly,480,64,Cambio de Herramienta,12.0,1646,43
+2026-10-04,Turno 1 - Matutino,Line_B_CNC,480,0,Sin Paro,18.0,1505,47
+2026-10-04,Turno 2 - Vespertino,Line_B_CNC,480,20,Falla Mecánica,18.0,1336,32
+2026-10-04,Turno 3 - Nocturno,Line_B_CNC,480,0,Sin Paro,18.0,1355,36
+2026-10-04,Turno 1 - Matutino,Line_C_Packaging,480,26,Falla Mecánica,8.0,3223,54
+2026-10-04,Turno 2 - Vespertino,Line_C_Packaging,480,35,Falta de Material,8.0,2883,61
+2026-10-04,Turno 3 - Nocturno,Line_C_Packaging,480,84,Falla Mecánica,8.0,2379,36
+2026-10-05,Turno 1 - Matutino,Line_A_Assembly,480,33,Falta de Material,12.0,1934,70
+2026-10-05,Turno 2 - Vespertino,Line_A_Assembly,480,18,Mantenimiento Preventivo,12.0,2091,36
+2026-10-05,Turno 3 - Nocturno,Line_A_Assembly,480,90,Falla Mecánica,12.0,1546,67
+2026-10-05,Turno 1 - Matutino,Line_B_CNC,480,60,Falla Mecánica,18.0,1272,48
+2026-10-05,Turno 2 - Vespertino,Line_B_CNC,480,65,Cambio de Herramienta,18.0,1196,69
+2026-10-05,Turno 3 - Nocturno,Line_B_CNC,480,28,Falla Mecánica,18.0,1271,69
+2026-10-05,Turno 1 - Matutino,Line_C_Packaging,480,29,Falla Mecánica,8.0,3067,51
+2026-10-05,Turno 2 - Vespertino,Line_C_Packaging,480,41,Ajuste de Calidad,8.0,2748,97
+2026-10-05,Turno 3 - Nocturno,Line_C_Packaging,480,0,Sin Paro,8.0,2845,59
+2026-10-06,Turno 1 - Matutino,Line_A_Assembly,480,9,Mantenimiento Preventivo,12.0,2241,91
+2026-10-06,Turno 2 - Vespertino,Line_A_Assembly,480,72,Cambio de Herramienta,12.0,1847,78
+2026-10-06,Turno 3 - Nocturno,Line_A_Assembly,480,12,Mantenimiento Preventivo,12.0,1882,72
+2026-10-06,Turno 1 - Matutino,Line_B_CNC,480,54,Falta de Material,18.0,1325,71
+2026-10-06,Turno 2 - Vespertino,Line_B_CNC,480,72,Falla Mecánica,18.0,1162,72
+2026-10-06,Turno 3 - Nocturno,Line_B_CNC,480,21,Falta de Material,18.0,1203,55
+2026-10-06,Turno 1 - Matutino,Line_C_Packaging,480,26,Falla Mecánica,8.0,3107,76
+2026-10-06,Turno 2 - Vespertino,Line_C_Packaging,480,18,Falta de Material,8.0,2942,33
+2026-10-06,Turno 3 - Nocturno,Line_C_Packaging,480,0,Sin Paro,8.0,2890,57
+2026-10-07,Turno 1 - Matutino,Line_A_Assembly,480,54,Falta de Material,12.0,1955,48
+2026-10-07,Turno 2 - Vespertino,Line_A_Assembly,480,50,Falla Mecánica,12.0,1856,65
+2026-10-07,Turno 3 - Nocturno,Line_A_Assembly,480,62,Mantenimiento Preventivo,12.0,1800,28
+2026-10-07,Turno 1 - Matutino,Line_B_CNC,480,19,Falla Mecánica,18.0,1359,44
+2026-10-07,Turno 2 - Vespertino,Line_B_CNC,480,0,Sin Paro,18.0,1451,84
+2026-10-07,Turno 3 - Nocturno,Line_B_CNC,480,38,Cambio de Herramienta,18.0,1220,41
+2026-10-07,Turno 1 - Matutino,Line_C_Packaging,480,0,Sin Paro,8.0,3386,63
+2026-10-07,Turno 2 - Vespertino,Line_C_Packaging,480,48,Mantenimiento Preventivo,8.0,2712,67
+2026-10-07,Turno 3 - Nocturno,Line_C_Packaging,480,29,Falta de Material,8.0,2689,38
+2026-10-08,Turno 1 - Matutino,Line_A_Assembly,480,45,Falla Mecánica,12.0,2010,46
+2026-10-08,Turno 2 - Vespertino,Line_A_Assembly,480,16,Falla Mecánica,12.0,2009,47
+2026-10-08,Turno 3 - Nocturno,Line_A_Assembly,480,32,Falta de Material,12.0,1801,67
+2026-10-08,Turno 1 - Matutino,Line_B_CNC,480,54,Falta de Material,18.0,1242,75
+2026-10-08,Turno 2 - Vespertino,Line_B_CNC,480,29,Cambio de Herramienta,18.0,1357,62
+2026-10-08,Turno 3 - Nocturno,Line_B_CNC,480,32,Falla Mecánica,18.0,1214,73
+2026-10-08,Turno 1 - Matutino,Line_C_Packaging,480,0,Sin Paro,8.0,3126,48
+2026-10-08,Turno 2 - Vespertino,Line_C_Packaging,480,23,Cambio de Herramienta,8.0,3010,74
+2026-10-08,Turno 3 - Nocturno,Line_C_Packaging,480,0,Sin Paro,8.0,3044,78
+2026-10-09,Turno 1 - Matutino,Line_A_Assembly,480,26,Mantenimiento Preventivo,12.0,2136,89
+2026-10-09,Turno 2 - Vespertino,Line_A_Assembly,480,52,Ajuste de Calidad,12.0,1851,97
+2026-10-09,Turno 3 - Nocturno,Line_A_Assembly,480,0,Sin Paro,12.0,1927,38
+2026-10-09,Turno 1 - Matutino,Line_B_CNC,480,49,Ajuste de Calidad,18.0,1358,62
+2026-10-09,Turno 2 - Vespertino,Line_B_CNC,480,0,Sin Paro,18.0,1391,47
+2026-10-09,Turno 3 - Nocturno,Line_B_CNC,480,0,Sin Paro,18.0,1282,28
+2026-10-09,Turno 1 - Matutino,Line_C_Packaging,480,44,Falla Mecánica,8.0,2849,65
+2026-10-09,Turno 2 - Vespertino,Line_C_Packaging,480,75,Cambio de Herramienta,8.0,2783,52
+2026-10-09,Turno 3 - Nocturno,Line_C_Packaging,480,0,Sin Paro,8.0,2850,75
+2026-10-10,Turno 1 - Matutino,Line_A_Assembly,480,37,Falla Mecánica,12.0,2039,52
+2026-10-10,Turno 2 - Vespertino,Line_A_Assembly,480,0,Sin Paro,12.0,2081,93
+2026-10-10,Turno 3 - Nocturno,Line_A_Assembly,480,42,Falla Mecánica,12.0,1844,28
+2026-10-10,Turno 1 - Matutino,Line_B_CNC,480,0,Sin Paro,18.0,1464,75
+2026-10-10,Turno 2 - Vespertino,Line_B_CNC,480,0,Sin Paro,18.0,1421,52
+2026-10-10,Turno 3 - Nocturno,Line_B_CNC,480,65,Falta de Material,18.0,1159,30
+2026-10-10,Turno 1 - Matutino,Line_C_Packaging,480,0,Sin Paro,8.0,3284,69
+2026-10-10,Turno 2 - Vespertino,Line_C_Packaging,480,47,Falta de Material,8.0,2745,58
+2026-10-10,Turno 3 - Nocturno,Line_C_Packaging,480,40,Falta de Material,8.0,2665,50
+2026-10-11,Turno 1 - Matutino,Line_A_Assembly,480,39,Falla Mecánica,12.0,2069,69
+2026-10-11,Turno 2 - Vespertino,Line_A_Assembly,480,66,Cambio de Herramienta,12.0,1753,51
+2026-10-11,Turno 3 - Nocturno,Line_A_Assembly,480,0,Sin Paro,12.0,2039,41
+2026-10-11,Turno 1 - Matutino,Line_B_CNC,480,64,Falta de Material,18.0,1279,32
+2026-10-11,Turno 2 - Vespertino,Line_B_CNC,480,0,Sin Paro,18.0,1358,46
+2026-10-11,Turno 3 - Nocturno,Line_B_CNC,480,0,Sin Paro,18.0,1271,29
+2026-10-11,Turno 1 - Matutino,Line_C_Packaging,480,0,Sin Paro,8.0,3320,76
+2026-10-11,Turno 2 - Vespertino,Line_C_Packaging,480,34,Falta de Material,8.0,2885,47
+2026-10-11,Turno 3 - Nocturno,Line_C_Packaging,480,12,Ajuste de Calidad,8.0,3001,112
+2026-10-12,Turno 1 - Matutino,Line_A_Assembly,480,0,Sin Paro,12.0,2124,83
+2026-10-12,Turno 2 - Vespertino,Line_A_Assembly,480,69,Falla Mecánica,12.0,1747,71
+2026-10-12,Turno 3 - Nocturno,Line_A_Assembly,480,86,Falta de Material,12.0,1705,56
+2026-10-12,Turno 1 - Matutino,Line_B_CNC,480,0,Sin Paro,18.0,1517,71
+2026-10-12,Turno 2 - Vespertino,Line_B_CNC,480,74,Cambio de Herramienta,18.0,1231,49
+2026-10-12,Turno 3 - Nocturno,Line_B_CNC,480,88,Cambio de Herramienta,18.0,1105,62
+2026-10-12,Turno 1 - Matutino,Line_C_Packaging,480,61,Falta de Material,8.0,2798,29
+2026-10-12,Turno 2 - Vespertino,Line_C_Packaging,480,44,Cambio de Herramienta,8.0,2970,31
+2026-10-12,Turno 3 - Nocturno,Line_C_Packaging,480,74,Falta de Material,8.0,2564,26
+2026-10-13,Turno 1 - Matutino,Line_A_Assembly,480,59,Cambio de Herramienta,12.0,1861,51
+2026-10-13,Turno 2 - Vespertino,Line_A_Assembly,480,0,Sin Paro,12.0,2113,76
+2026-10-13,Turno 3 - Nocturno,Line_A_Assembly,480,0,Sin Paro,12.0,2032,54
+2026-10-13,Turno 1 - Matutino,Line_B_CNC,480,47,Falla Mecánica,18.0,1301,76
+2026-10-13,Turno 2 - Vespertino,Line_B_CNC,480,0,Sin Paro,18.0,1402,73
+2026-10-13,Turno 3 - Nocturno,Line_B_CNC,480,0,Sin Paro,18.0,1373,57
+2026-10-13,Turno 1 - Matutino,Line_C_Packaging,480,61,Falla Mecánica,8.0,2816,60
+2026-10-13,Turno 2 - Vespertino,Line_C_Packaging,480,31,Ajuste de Calidad,8.0,3066,123
+2026-10-13,Turno 3 - Nocturno,Line_C_Packaging,480,75,Falta de Material,8.0,2546,27
+2026-10-14,Turno 1 - Matutino,Line_A_Assembly,480,59,Falla Mecánica,12.0,1871,46
+2026-10-14,Turno 2 - Vespertino,Line_A_Assembly,480,53,Ajuste de Calidad,12.0,1840,104
+2026-10-14,Turno 3 - Nocturno,Line_A_Assembly,480,0,Sin Paro,12.0,1928,34
+2026-10-14,Turno 1 - Matutino,Line_B_CNC,480,14,Mantenimiento Preventivo,18.0,1394,67
+2026-10-14,Turno 2 - Vespertino,Line_B_CNC,480,0,Sin Paro,18.0,1418,75
+2026-10-14,Turno 3 - Nocturno,Line_B_CNC,480,0,Sin Paro,18.0,1278,28
+2026-10-14,Turno 1 - Matutino,Line_C_Packaging,480,22,Cambio de Herramienta,8.0,3007,78
+2026-10-14,Turno 2 - Vespertino,Line_C_Packaging,480,42,Ajuste de Calidad,8.0,2769,83
+2026-10-14,Turno 3 - Nocturno,Line_C_Packaging,480,0,Sin Paro,8.0,2850,68
+2026-10-15,Turno 1 - Matutino,Line_A_Assembly,480,0,Sin Paro,12.0,2099,33
+2026-10-15,Turno 2 - Vespertino,Line_A_Assembly,480,58,Cambio de Herramienta,12.0,1882,33
+2026-10-15,Turno 3 - Nocturno,Line_A_Assembly,480,51,Falla Mecánica,12.0,1818,74
+2026-10-15,Turno 1 - Matutino,Line_B_CNC,480,21,Ajuste de Calidad,18.0,1404,48
+2026-10-15,Turno 2 - Vespertino,Line_B_CNC,480,57,Falla Mecánica,18.0,1249,27
+2026-10-15,Turno 3 - Nocturno,Line_B_CNC,480,90,Falla Mecánica,18.0,1122,54
+2026-10-15,Turno 1 - Matutino,Line_C_Packaging,480,0,Sin Paro,8.0,3352,56
+2026-10-15,Turno 2 - Vespertino,Line_C_Packaging,480,0,Sin Paro,8.0,3293,46
+2026-10-15,Turno 3 - Nocturno,Line_C_Packaging,480,0,Sin Paro,8.0,2979,53
+2026-10-16,Turno 1 - Matutino,Line_A_Assembly,480,37,Cambio de Herramienta,12.0,1966,85
+2026-10-16,Turno 2 - Vespertino,Line_A_Assembly,480,67,Falla Mecánica,12.0,1796,60
+2026-10-16,Turno 3 - Nocturno,Line_A_Assembly,480,16,Cambio de Herramienta,12.0,1878,56
+2026-10-16,Turno 1 - Matutino,Line_B_CNC,480,37,Cambio de Herramienta,18.0,1399,71
+2026-10-16,Turno 2 - Vespertino,Line_B_CNC,480,11,Cambio de Herramienta,18.0,1321,41
+2026-10-16,Turno 3 - Nocturno,Line_B_CNC,480,50,Falta de Material,18.0,1199,50
+2026-10-16,Turno 1 - Matutino,Line_C_Packaging,480,0,Sin Paro,8.0,3144,41
+2026-10-16,Turno 2 - Vespertino,Line_C_Packaging,480,49,Falta de Material,8.0,2783,53
+2026-10-16,Turno 3 - Nocturno,Line_C_Packaging,480,65,Cambio de Herramienta,8.0,2554,37
+2026-10-17,Turno 1 - Matutino,Line_A_Assembly,480,29,Cambio de Herramienta,12.0,2107,92
+2026-10-17,Turno 2 - Vespertino,Line_A_Assembly,480,34,Falla Mecánica,12.0,1943,71
+2026-10-17,Turno 3 - Nocturno,Line_A_Assembly,480,0,Sin Paro,12.0,1983,47
+2026-10-17,Turno 1 - Matutino,Line_B_CNC,480,29,Falla Mecánica,18.0,1351,46
+2026-10-17,Turno 2 - Vespertino,Line_B_CNC,480,26,Falla Mecánica,18.0,1385,61
+2026-10-17,Turno 3 - Nocturno,Line_B_CNC,480,32,Falta de Material,18.0,1263,32
+2026-10-17,Turno 1 - Matutino,Line_C_Packaging,480,39,Cambio de Herramienta,8.0,2997,37
+2026-10-17,Turno 2 - Vespertino,Line_C_Packaging,480,71,Falla Mecánica,8.0,2557,46
+2026-10-17,Turno 3 - Nocturno,Line_C_Packaging,480,20,Falla Mecánica,8.0,2935,77
+2026-10-18,Turno 1 - Matutino,Line_A_Assembly,480,35,Falla Mecánica,12.0,2084,69
+2026-10-18,Turno 2 - Vespertino,Line_A_Assembly,480,0,Sin Paro,12.0,2035,62
+2026-10-18,Turno 3 - Nocturno,Line_A_Assembly,480,82,Falla Mecánica,12.0,1655,46
+2026-10-18,Turno 1 - Matutino,Line_B_CNC,480,14,Falta de Material,18.0,1451,88
+2026-10-18,Turno 2 - Vespertino,Line_B_CNC,480,37,Falla Mecánica,18.0,1233,38
+2026-10-18,Turno 3 - Nocturno,Line_B_CNC,480,38,Falla Mecánica,18.0,1208,55
+2026-10-18,Turno 1 - Matutino,Line_C_Packaging,480,33,Falla Mecánica,8.0,2988,73
+2026-10-18,Turno 2 - Vespertino,Line_C_Packaging,480,39,Mantenimiento Preventivo,8.0,2973,60
+2026-10-18,Turno 3 - Nocturno,Line_C_Packaging,480,44,Cambio de Herramienta,8.0,2708,56
+2026-10-19,Turno 1 - Matutino,Line_A_Assembly,480,0,Sin Paro,12.0,2262,39
+2026-10-19,Turno 2 - Vespertino,Line_A_Assembly,480,49,Falta de Material,12.0,1944,83
+2026-10-19,Turno 3 - Nocturno,Line_A_Assembly,480,86,Falta de Material,12.0,1657,72
+2026-10-19,Turno 1 - Matutino,Line_B_CNC,480,62,Cambio de Herramienta,18.0,1283,75
+2026-10-19,Turno 2 - Vespertino,Line_B_CNC,480,0,Sin Paro,18.0,1411,31
+2026-10-19,Turno 3 - Nocturno,Line_B_CNC,480,15,Mantenimiento Preventivo,18.0,1300,42
+2026-10-19,Turno 1 - Matutino,Line_C_Packaging,480,27,Cambio de Herramienta,8.0,3146,80
+2026-10-19,Turno 2 - Vespertino,Line_C_Packaging,480,65,Falta de Material,8.0,2714,29
+2026-10-19,Turno 3 - Nocturno,Line_C_Packaging,480,65,Cambio de Herramienta,8.0,2461,29
+2026-10-20,Turno 1 - Matutino,Line_A_Assembly,480,62,Falla Mecánica,12.0,1993,79
+2026-10-20,Turno 2 - Vespertino,Line_A_Assembly,480,68,Falla Mecánica,12.0,1752,32
+2026-10-20,Turno 3 - Nocturno,Line_A_Assembly,480,0,Sin Paro,12.0,2053,82
+2026-10-20,Turno 1 - Matutino,Line_B_CNC,480,59,Cambio de Herramienta,18.0,1238,45
+2026-10-20,Turno 2 - Vespertino,Line_B_CNC,480,0,Sin Paro,18.0,1414,75
+2026-10-20,Turno 3 - Nocturno,Line_B_CNC,480,32,Mantenimiento Preventivo,18.0,1223,62
+2026-10-20,Turno 1 - Matutino,Line_C_Packaging,480,34,Falta de Material,8.0,2990,28
+2026-10-20,Turno 2 - Vespertino,Line_C_Packaging,480,38,Mantenimiento Preventivo,8.0,3017,52
+2026-10-20,Turno 3 - Nocturno,Line_C_Packaging,480,36,Cambio de Herramienta,8.0,2806,51
+2026-10-21,Turno 1 - Matutino,Line_A_Assembly,480,60,Mantenimiento Preventivo,12.0,1864,59
+2026-10-21,Turno 2 - Vespertino,Line_A_Assembly,480,75,Falta de Material,12.0,1701,29
+2026-10-21,Turno 3 - Nocturno,Line_A_Assembly,480,0,Sin Paro,12.0,2051,52
+2026-10-21,Turno 1 - Matutino,Line_B_CNC,480,0,Sin Paro,18.0,1423,30
+2026-10-21,Turno 2 - Vespertino,Line_B_CNC,480,0,Sin Paro,18.0,1445,66
+2026-10-21,Turno 3 - Nocturno,Line_B_CNC,480,36,Cambio de Herramienta,18.0,1218,43
+2026-10-21,Turno 1 - Matutino,Line_C_Packaging,480,0,Sin Paro,8.0,3240,84
+2026-10-21,Turno 2 - Vespertino,Line_C_Packaging,480,0,Sin Paro,8.0,3298,44
+2026-10-21,Turno 3 - Nocturno,Line_C_Packaging,480,78,Falla Mecánica,8.0,2548,55
+2026-10-22,Turno 1 - Matutino,Line_A_Assembly,480,0,Sin Paro,12.0,2162,75
+2026-10-22,Turno 2 - Vespertino,Line_A_Assembly,480,0,Sin Paro,12.0,2199,66
+2026-10-22,Turno 3 - Nocturno,Line_A_Assembly,480,92,Mantenimiento Preventivo,12.0,1571,28
+2026-10-22,Turno 1 - Matutino,Line_B_CNC,480,0,Sin Paro,18.0,1398,83
+2026-10-22,Turno 2 - Vespertino,Line_B_CNC,480,28,Cambio de Herramienta,18.0,1336,37
+2026-10-22,Turno 3 - Nocturno,Line_B_CNC,480,54,Cambio de Herramienta,18.0,1194,58
+2026-10-22,Turno 1 - Matutino,Line_C_Packaging,480,0,Sin Paro,8.0,3401,83
+2026-10-22,Turno 2 - Vespertino,Line_C_Packaging,480,50,Falta de Material,8.0,2927,52
+2026-10-22,Turno 3 - Nocturno,Line_C_Packaging,480,22,Falla Mecánica,8.0,2885,41
+2026-10-23,Turno 1 - Matutino,Line_A_Assembly,480,18,Cambio de Herramienta,12.0,2019,69
+2026-10-23,Turno 2 - Vespertino,Line_A_Assembly,480,0,Sin Paro,12.0,2083,75
+2026-10-23,Turno 3 - Nocturno,Line_A_Assembly,480,0,Sin Paro,12.0,1886,73
+2026-10-23,Turno 1 - Matutino,Line_B_CNC,480,48,Cambio de Herramienta,18.0,1278,49
+2026-10-23,Turno 2 - Vespertino,Line_B_CNC,480,33,Falla Mecánica,18.0,1244,72
+2026-10-23,Turno 3 - Nocturno,Line_B_CNC,480,50,Cambio de Herramienta,18.0,1191,37
+2026-10-23,Turno 1 - Matutino,Line_C_Packaging,480,58,Falla Mecánica,8.0,2739,64
+2026-10-23,Turno 2 - Vespertino,Line_C_Packaging,480,0,Sin Paro,8.0,3200,38
+2026-10-23,Turno 3 - Nocturno,Line_C_Packaging,480,68,Mantenimiento Preventivo,8.0,2494,66
+2026-10-24,Turno 1 - Matutino,Line_A_Assembly,480,58,Ajuste de Calidad,12.0,1864,74
+2026-10-24,Turno 2 - Vespertino,Line_A_Assembly,480,40,Cambio de Herramienta,12.0,1892,45
+2026-10-24,Turno 3 - Nocturno,Line_A_Assembly,480,15,Mantenimiento Preventivo,12.0,1948,45
+2026-10-24,Turno 1 - Matutino,Line_B_CNC,480,14,Mantenimiento Preventivo,18.0,1452,81
+2026-10-24,Turno 2 - Vespertino,Line_B_CNC,480,0,Sin Paro,18.0,1436,44
+2026-10-24,Turno 3 - Nocturno,Line_B_CNC,480,0,Sin Paro,18.0,1280,37
+2026-10-24,Turno 1 - Matutino,Line_C_Packaging,480,23,Falta de Material,8.0,3255,67
+2026-10-24,Turno 2 - Vespertino,Line_C_Packaging,480,66,Falla Mecánica,8.0,2672,30
+2026-10-24,Turno 3 - Nocturno,Line_C_Packaging,480,0,Sin Paro,8.0,2915,48
+2026-10-25,Turno 1 - Matutino,Line_A_Assembly,480,48,Cambio de Herramienta,12.0,2053,82
+2026-10-25,Turno 2 - Vespertino,Line_A_Assembly,480,71,Mantenimiento Preventivo,12.0,1747,72
+2026-10-25,Turno 3 - Nocturno,Line_A_Assembly,480,0,Sin Paro,12.0,1972,34
+2026-10-25,Turno 1 - Matutino,Line_B_CNC,480,0,Sin Paro,18.0,1417,70
+2026-10-25,Turno 2 - Vespertino,Line_B_CNC,480,60,Mantenimiento Preventivo,18.0,1260,46
+2026-10-25,Turno 3 - Nocturno,Line_B_CNC,480,0,Sin Paro,18.0,1253,55
+2026-10-25,Turno 1 - Matutino,Line_C_Packaging,480,37,Falta de Material,8.0,3130,81
+2026-10-25,Turno 2 - Vespertino,Line_C_Packaging,480,39,Cambio de Herramienta,8.0,2923,76
+2026-10-25,Turno 3 - Nocturno,Line_C_Packaging,480,48,Falta de Material,8.0,2708,47
+2026-10-26,Turno 1 - Matutino,Line_A_Assembly,480,53,Falla Mecánica,12.0,1855,30
+2026-10-26,Turno 2 - Vespertino,Line_A_Assembly,480,0,Sin Paro,12.0,2012,44
+2026-10-26,Turno 3 - Nocturno,Line_A_Assembly,480,74,Cambio de Herramienta,12.0,1703,64
+2026-10-26,Turno 1 - Matutino,Line_B_CNC,480,0,Sin Paro,18.0,1446,75
+2026-10-26,Turno 2 - Vespertino,Line_B_CNC,480,63,Falta de Material,18.0,1255,59
+2026-10-26,Turno 3 - Nocturno,Line_B_CNC,480,0,Sin Paro,18.0,1289,64
+2026-10-26,Turno 1 - Matutino,Line_C_Packaging,480,56,Mantenimiento Preventivo,8.0,3005,32
+2026-10-26,Turno 2 - Vespertino,Line_C_Packaging,480,55,Falla Mecánica,8.0,2718,72
+2026-10-26,Turno 3 - Nocturno,Line_C_Packaging,480,0,Sin Paro,8.0,3067,33
+2026-10-27,Turno 1 - Matutino,Line_A_Assembly,480,10,Falla Mecánica,12.0,2105,94
+2026-10-27,Turno 2 - Vespertino,Line_A_Assembly,480,0,Sin Paro,12.0,2031,81
+2026-10-27,Turno 3 - Nocturno,Line_A_Assembly,480,46,Ajuste de Calidad,12.0,1739,100
+2026-10-27,Turno 1 - Matutino,Line_B_CNC,480,0,Sin Paro,18.0,1473,48
+2026-10-27,Turno 2 - Vespertino,Line_B_CNC,480,0,Sin Paro,18.0,1467,64
+2026-10-27,Turno 3 - Nocturno,Line_B_CNC,480,0,Sin Paro,18.0,1266,73
+2026-10-27,Turno 1 - Matutino,Line_C_Packaging,480,47,Ajuste de Calidad,8.0,2881,64
+2026-10-27,Turno 2 - Vespertino,Line_C_Packaging,480,16,Falla Mecánica,8.0,3013,33
+2026-10-27,Turno 3 - Nocturno,Line_C_Packaging,480,84,Ajuste de Calidad,8.0,2452,40
+2026-10-28,Turno 1 - Matutino,Line_A_Assembly,480,13,Falta de Material,12.0,2218,77
+2026-10-28,Turno 2 - Vespertino,Line_A_Assembly,480,13,Falla Mecánica,12.0,2034,55
+2026-10-28,Turno 3 - Nocturno,Line_A_Assembly,480,90,Falta de Material,12.0,1598,67
+2026-10-28,Turno 1 - Matutino,Line_B_CNC,480,24,Falla Mecánica,18.0,1353,64
+2026-10-28,Turno 2 - Vespertino,Line_B_CNC,480,51,Cambio de Herramienta,18.0,1260,42
+2026-10-28,Turno 3 - Nocturno,Line_B_CNC,480,81,Falla Mecánica,18.0,1119,64
+2026-10-28,Turno 1 - Matutino,Line_C_Packaging,480,31,Cambio de Herramienta,8.0,3193,53
+2026-10-28,Turno 2 - Vespertino,Line_C_Packaging,480,0,Sin Paro,8.0,3109,69
+2026-10-28,Turno 3 - Nocturno,Line_C_Packaging,480,62,Falta de Material,8.0,2551,30
+2026-10-29,Turno 1 - Matutino,Line_A_Assembly,480,0,Sin Paro,12.0,2090,84
+2026-10-29,Turno 2 - Vespertino,Line_A_Assembly,480,22,Falta de Material,12.0,1972,37
+2026-10-29,Turno 3 - Nocturno,Line_A_Assembly,480,65,Falta de Material,12.0,1695,70
+2026-10-29,Turno 1 - Matutino,Line_B_CNC,480,0,Sin Paro,18.0,1447,86
+2026-10-29,Turno 2 - Vespertino,Line_B_CNC,480,46,Falta de Material,18.0,1243,56
+2026-10-29,Turno 3 - Nocturno,Line_B_CNC,480,89,Falla Mecánica,18.0,1031,58
+2026-10-29,Turno 1 - Matutino,Line_C_Packaging,480,38,Falta de Material,8.0,3118,75
+2026-10-29,Turno 2 - Vespertino,Line_C_Packaging,480,0,Sin Paro,8.0,3245,65
+2026-10-29,Turno 3 - Nocturno,Line_C_Packaging,480,16,Falta de Material,8.0,2915,63
+2026-10-30,Turno 1 - Matutino,Line_A_Assembly,480,37,Falta de Material,12.0,1979,50
+2026-10-30,Turno 2 - Vespertino,Line_A_Assembly,480,28,Falta de Material,12.0,1952,38
+2026-10-30,Turno 3 - Nocturno,Line_A_Assembly,480,16,Falla Mecánica,12.0,1918,50
+2026-10-30,Turno 1 - Matutino,Line_B_CNC,480,26,Cambio de Herramienta,18.0,1411,76
+2026-10-30,Turno 2 - Vespertino,Line_B_CNC,480,20,Ajuste de Calidad,18.0,1291,102
+2026-10-30,Turno 3 - Nocturno,Line_B_CNC,480,25,Falla Mecánica,18.0,1271,53
+2026-10-30,Turno 1 - Matutino,Line_C_Packaging,480,37,Falla Mecánica,8.0,3033,46
+2026-10-30,Turno 2 - Vespertino,Line_C_Packaging,480,72,Cambio de Herramienta,8.0,2618,34
+2026-10-30,Turno 3 - Nocturno,Line_C_Packaging,480,0,Sin Paro,8.0,2831,36

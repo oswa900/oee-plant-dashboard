@@ -4,9 +4,13 @@ Carga los registros de producción a SQLite, limpia datos y calcula
 Disponibilidad, Rendimiento, Calidad y OEE por turno y línea.
 """
 
+import logging
 import sqlite3
 from pathlib import Path
 import pandas as pd
+
+logging.basicConfig(level=logging.INFO, format="%(asctime)s [%(levelname)s] %(message)s")
+logger = logging.getLogger(__name__)
 
 BASE_DIR = Path(__file__).resolve().parent.parent
 DEFAULT_CSV = BASE_DIR / "data" / "production_logs.csv"

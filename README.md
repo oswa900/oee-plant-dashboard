@@ -50,3 +50,9 @@ python src/oee_pipeline.py
 # 3. Launch dashboard
 streamlit run app.py
 ```
+
+## Testing
+
+```bash
+python -m unittest discover -s tests -v
+```

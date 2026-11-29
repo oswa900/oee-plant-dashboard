@@ -315,3 +315,9 @@ with st.expander("Registros detallados de producción"):
         filtered[display_cols].sort_values(["date", "line_id"], ascending=[False, True]),
         use_container_width=True,
     )
+    st.download_button(
+        "Descargar reporte filtrado (CSV)",
+        data=filtered[display_cols].to_csv(index=False).encode("utf-8"),
+        file_name="oee_filtered_report.csv",
+        mime="text/csv",
+    )

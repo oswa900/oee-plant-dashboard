@@ -1,5 +1,7 @@
 # Plant OEE & Process Digitalization Dashboard
 
+[![CI](https://github.com/oswa900/oee-plant-dashboard/actions/workflows/ci.yml/badge.svg)](https://github.com/oswa900/oee-plant-dashboard/actions/workflows/ci.yml)
+
 Interactive manufacturing analytics dashboard to monitor **Overall Equipment Effectiveness (OEE)** across production lines and shifts, identify downtime root causes via Pareto analysis, and track scrap/defect trends.
 
 ## Business Problem
